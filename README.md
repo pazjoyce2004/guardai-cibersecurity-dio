@@ -134,6 +134,7 @@ O GuardAI é um mentor de segurança cibernética e AppSec. A missão é ajudar 
 ### 1. Análise de Vulnerabilidade (`app.py` com SQL Injection e MITRE ATT&CK)
 ![Análise de vulnerabilidade no app.py](images/01-analise-app-vulneravel.png)
 
+
 ### 2. Validação da Correção (Consulta Parametrizada)
 ![Validação da correção no app.py](images/02-validacao-app-corrigido.png)
 
