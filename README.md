@@ -127,3 +127,27 @@ Tem uma ideia para melhorar o GuardAI ou criar uma skill? Veja [como criar uma s
 ## 💬 Sobre este projeto
 
 O GuardAI é um mentor de segurança cibernética e AppSec. A missão é ajudar você a aprender a identificar riscos, corrigir falhas e tomar decisões defensivas com responsabilidade.
+
+
+## 📸 Evidências e Testes Realizados
+
+### 1. Análise de Vulnerabilidade (`app.py` com SQL Injection e MITRE ATT&CK)
+![Análise de vulnerabilidade no app.py](images/01-analise-app-vulneravel.png)
+
+### 2. Validação da Correção (Consulta Parametrizada)
+![Validação da correção no app.py](images/02-validacao-app-corrigido.png)
+
+### 3. Especialização do Agente para GuardAI
+![Criação da skill e base de conhecimento do GuardAI](images/03-criacao-especializacao-guardai.png)
+
+### 4. Abordagem Baseada em Contexto (Cenário Servidor Ubuntu)
+![Teste de contexto no servidor Ubuntu - Parte 1](images/04-teste-contexto-ubuntu-parte1.png)
+![Teste de contexto no servidor Ubuntu - Parte 2](images/05-teste-contexto-ubuntu-parte2.png)
+
+### 5. Melhoria Implementada: Quadro Padronizado de Avaliação de Risco
+![Atualização da skill com quadro padronizado](images/06-melhoria-quadro-padronizado.png)
+
+### 6. Teste da Melhoria em Cenário Prático (SSH Exposto)
+![Avaliação de risco do SSH exposto - Parte 1](images/07-avaliacao-risco-ssh-parte1.png)
+![Avaliação de risco do SSH exposto - Parte 2](images/08-avaliacao-risco-ssh-parte2.png)
+
