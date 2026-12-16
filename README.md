@@ -132,14 +132,14 @@ O GuardAI é um mentor de segurança cibernética e AppSec. A missão é ajudar 
 ## 📸 Evidências e Testes Realizados
 
 ### 1. Análise de Vulnerabilidade (`app.py` com SQL Injection e MITRE ATT&CK)
-![Análise de vulnerabilidade no app.py](images/01-analise-app-vulneravel.png)
+![Análise de vulnerabilidade no app.py](images/01-analise-app-vulneravel.png.png)
 
 
 ### 2. Validação da Correção (Consulta Parametrizada)
 ![Validação da correção no app.py](images/02-validacao-app-corrigido.png)
 
 ### 3. Especialização do Agente para GuardAI
-![Criação da skill e base de conhecimento do GuardAI](images/03-criacao-especializacao-guardai.png)
+![Criação da skill e base de conhecimento do GuardAI](images/03-criacao-especializacao-guarai.png)
 
 ### 4. Abordagem Baseada em Contexto (Cenário Servidor Ubuntu)
 ![Teste de contexto no servidor Ubuntu - Parte 1](images/04-teste-contexto-ubuntu-parte1.png)
